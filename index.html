@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+  <style>
+    @import url(https://fonts.google.com/specimen/Inter);
+
+    :root {
+      --background: #000;
+      --Green: hsl(75, 94%, 57%);
+      --White: hsl(0, 0%, 100%);
+      --Grey1: hsl(0, 0%, 20%);
+      --Grey2: hsl(0, 0%, 12%);
+      --Grey3: hsl(0, 0%, 8%)
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--background);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: var(--White);
+    }
+
+    .card {
+      width: 300px;
+      height: 410px;
+      padding: 22px;
+      font-weight: 500;
+      background-color: var(--Grey3);
+      border-radius: 14px;
+      position: relative;
+      text-align: center;
+    }
+
+    #profilePic {
+      background: url(assets/images/avatar-jessica.jpeg);
+      background-size: contain;
+      background-repeat: no-repeat;
+      width: 80px;
+      height: 80px;
+      border-radius: 100%;
+      margin: 0 auto;
+    }
+
+    h3,
+    h5 {
+      padding: 3px;
+    }
+
+    h5 {
+      color: var(--Green);
+    }
+
+    .card p {
+      margin-top: 15px;
+      font-size: 14px;
+      padding: 8px 0;
+      color: hsl(0, 1%, 49%);
+    }
+
+    .buttons {
+      position: relative;
+      width: 100%;
+    }
+
+    .buttons a {
+      padding: 6px 0;
+      display: block;
+      text-align: center;
+      border-radius: 4px;
+      background-color: hsl(0, 0%, 20%);
+      text-decoration: none;
+      color: hsl(0, 0%, 100%);
+      margin: 8px 0;
+    }
+
+    .buttons a:hover {
+      background-color: var(--Green);
+
+    }
+
+    .attribution {
+      margin: 15px 0;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div id="profilePic"></div>
+    <h3>Jessica Randall</h3>
+    <h5>London, United Kingdom</h5>
+
+    <p>"Front-end developer and avid reader."</p>
+
+    <div class="buttons">
+      <a href="#">GitHub</a>
+      <a href="#">Frontend Mentor</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Mandla Dlamini</a>.
+  </div>
+</body>
+
+</html>
